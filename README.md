@@ -12,11 +12,31 @@ This project classifies Iris flowers into 3 species: **Setosa, Versicolor, and V
 - **Pandas, NumPy** - Data manipulation
 - **Matplotlib, Seaborn** - Data visualization  
 - **Scikit-learn** - Machine Learning model
+	Width of the petal
 
+🎯 Target
+
+Species of Iris Flower 🌸
+
+🤖 Machine Learning
+
+The dataset is divided into:
+
+🏋️ Training Data
+🧪 Testing Data
+
+A machine learning classification model is trained using the flower measurements to predict the Iris species.
 ## 📈 Model Used
 **Decision Tree Classifier**
 - **Accuracy**: 95.5%
 - Also performed EDA and data visualization to understand feature relationships
+📈 Model Evaluation
+
+The model performance can be evaluated using:
+
+🎯 Accuracy Score
+📊 Classification Report
+🔢 Confusion Matrix
 
 ## 🚀 How to Run
 1. Clone this repository
